@@ -1,0 +1,6 @@
+.DS_Store
+Archive/
+logs/
+logs*/
+*.zip
+*.tar.gz
